@@ -84,4 +84,15 @@ Geliştirme Notları
 
 
 
+Lisans
+
+Kod MIT lisanslıdır (LICENSE dosyası).
+fon.wav ve 1.wav bu lisansın kapsamında değildir: kaynakları bilinmiyor, hakları
+sahiplerine aittir. Oyunu paylaşırken ya da değiştirirken kendi müziklerinizi koyun.
+
+The code is under the MIT License. The music files fon.wav and 1.wav are not
+covered by it; their origin is unknown and all rights stay with their owners.
+
+
+
 İyi eğlenceler!
